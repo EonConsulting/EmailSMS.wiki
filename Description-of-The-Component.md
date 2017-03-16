@@ -1,0 +1,3 @@
+# Description of the Component 
+
+Unisa SMS-Email component is an easy to use component using the php stencil it adds the capability to send SMS/MMS and email messages to mobile phones from the web. It currently supports a free way to send SMS messages through E-Mail gateways provided by the wireless carriers.The SMS-Email component also supports 9 paid services, Call Fire, EZTexting, Flowroute, LabsMobile, Mozeo, Nexmo, Plivo, Twilio and Zenvia amongst the sms services.  The Emails utilises laravel drivers for SMTP, Mailgun, Mandrill, Amazon SES, PHP's mail function, and sendmail, allowing you to quickly get started sending mail through a local or cloud based service of your choice.  
