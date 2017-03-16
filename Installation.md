@@ -42,7 +42,7 @@ Inside of the `psr-4` tag, load the following:
 ````
 
 "EONConsulting\\PHPStencil\\": "Packages/EmailSMS/src"
-
+"EONConsulting\\LaravelLTI\\": "Packages/LaravelLTI/src/"
 ````
 
 ### Step 2.4 - Use as a global function instead of by namespace (Optional) 
@@ -65,6 +65,33 @@ And enter into it:
 
 ````
 
+### Step 2.5 -
+Inside the  composer.json file look for:
+
+
+````
+
+"require" : {
+  
+        ...
+
+````
+
+And enter into it:
+
+````
+
+        "guzzlehttp/guzzle": "~6.0",
+        "nexmo/client": "@beta",
+        "nexmo/laravel": "1.0.0-beta3",
+        "shvetsgroup/laravel-email-database-log": "*"
+
+````
+
+
+
+
+
 ## Step 3 - Registering the Service Provider
 
 ### Step 3.1
@@ -73,7 +100,11 @@ Open up `config/app.php`. In the `providers` array, enter the following:
 
 ````
 
-EONConsulting\EmailSMS\PHPStencilServiceProvider::class,
+EONConsulting\PHPStencil\PHPStencilServiceProvider::class,
+Nexmo\Laravel\NexmoServiceProvider::class,
+ShvetsGroup\LaravelEmailDatabaseLog\LaravelEmailDatabaseLogServiceProvider::class,
+EONConsulting\LaravelLTI\LaravelLTIServiceProvider::class,
+
 
 ````
 
@@ -84,6 +115,10 @@ In the same file, in the `aliases` array, enter:
 ````
 
 'EmailSMS' => \EONConsulting\PHPStencil\src\Facades\PHPStencil::class,
+'Nexmo' => \Nexmo\Laravel\Facade\Nexmo::class,
+'EmailLogger'=> \ShvetsGroup\src\ShvetsGroup\LaravelEmailDatabaseLog\EmailLogger::class,
+'LaravelLTI'=>EONConsulting\LaravelLTI\Facades\LaravelLTI::class,
+
 
 ````
 
