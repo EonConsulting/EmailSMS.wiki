@@ -147,22 +147,39 @@ php artisan migrate
 
 ````
 
-## Testing
+## Nexmo settings 
 
-Let's see this in action. Go to `routes/web.php` and where it says `return view('welcome');` replace that with 
+In the config/nexmo directory, If you're using API credentials, change these settings. Get your credentials from https://dashboard.nexmo.com | 'Settings'.
+
+API Credentials
+
+
 
 ````
 
-echo PHPStencil::output(); 
-// or
-echo phpstencil()->output(); // if you did step 2.4
+ 'api_key' => '7d57******',
+
+ 'api_secret' => 'eb5***********68a',
  
  ````
- 
- To test this out, go to the URL for this Laravel site.
- 
- You should now see the result "Hello World" being printed out to the screen.
 
+## Mail settings
+
+In the .env file  enter the below settings provided by your service provider. In this instance we are using [mailgun](https://www.mailgun.com/). If you dont have an acount register and get the credentials.
+
+
+````
+
+MAIL_DRIVER=mailgun
+MAIL_HOST=smtp.mailgun.org
+MAIL_PORT=587
+MAIL_USERNAME=****
+MAIL_PASSWORD=SG.U7Ps--A*****************4niVNVFBdwTKM_obcct8
+MAIL_ENCRYPTION=null
+MAILGUN_DOMAIN=san***********************380f45f7.mailgun.org
+MAILGUN_SECRET=key-e0ce10********************032d1a8
+
+`````  
 
 ## Configuration Files
 All of the configuration files for the SMS- Email App are stored in the config directory. Each option is documented, so feel free to look through the files and get familiar with the options available to you.
