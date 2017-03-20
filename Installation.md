@@ -134,6 +134,8 @@ In the command line / terminal, enter the following command in the root of the L
 
 composer dump-autoload -o
 
+composer update
+
 ````
 
 ## Migrations
