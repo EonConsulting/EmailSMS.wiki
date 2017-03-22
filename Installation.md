@@ -41,7 +41,7 @@ Inside of the `psr-4` tag, load the following:
 
 ````
 
-"EONConsulting\\PHPStencil\\": "Packages/EmailSMS/src"
+"EONConsulting\\EmailSMS\\": "Packages/EmailSMS/src"
 "EONConsulting\\LaravelLTI\\": "Packages/LaravelLTI/src/"
 ````
 
@@ -100,7 +100,7 @@ Open up `config/app.php`. In the `providers` array, enter the following:
 
 ````
 
-EONConsulting\PHPStencil\PHPStencilServiceProvider::class,
+EONConsulting\EmailSMS\EmailSMSServiceProvider::class,
 Nexmo\Laravel\NexmoServiceProvider::class,
 ShvetsGroup\LaravelEmailDatabaseLog\LaravelEmailDatabaseLogServiceProvider::class,
 EONConsulting\LaravelLTI\LaravelLTIServiceProvider::class,
@@ -114,7 +114,7 @@ In the same file, in the `aliases` array, enter:
 
 ````
 
-'EmailSMS' => \EONConsulting\PHPStencil\src\Facades\PHPStencil::class,
+'EmailSMS' => \EONConsulting\EmailSMS\src\Facades\EmailSMS::class,
 'Nexmo' => \Nexmo\Laravel\Facade\Nexmo::class,
 'EmailLogger'=> \ShvetsGroup\src\ShvetsGroup\LaravelEmailDatabaseLog\EmailLogger::class,
 'LaravelLTI'=>EONConsulting\LaravelLTI\Facades\LaravelLTI::class,
