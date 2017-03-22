@@ -33,7 +33,7 @@ This command will do nothing if the queue is empty. But if there’s an item on 
 
            php artisan queue:work   
  
-Open the browser and type http://your_host:8000/ you should be able to play around with the User interface of the component.
+Open the browser and type http://your_host:8000/mailapp you should be able to play around with the User interface of the component.
          
 ## Sending Mail 
 The component allows you to store your e-mail messages in views. For example, to organize your e-mails, you could create an emails directory within your resources/views directory:
